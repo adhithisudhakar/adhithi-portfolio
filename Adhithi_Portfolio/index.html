@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adhithi | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div class="scroll-progress" id="scroll-progress"></div>
+    
+<!-- Navbar -->
+<nav class="navbar">
+
+    <a href="#" class="logo">Adhithi<span>Sudhakar</span></a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#internship">Internship</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
+
+    <!-- Home -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>S. Adhithi</span></h1>
+
+            <h2 class="typing-line">
+                <span id="typing"></span>
+                <span class="cursor">|</span>
+            </h2>
+
+            <p class="intro">
+                I am an M.Sc. Computer Science student passionate
+                about web development, programming and UI/UX design.
+                I love learning technologies and building creative projects.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn">View Projects</a>
+
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+
+                <a href="Adhithi_Full_Stack_Resume.pdf"
+                   download class="btn resume-btn">
+                   Download Resume ↓
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Profile Photo -->
+        <div class="hero-image">
+            <img src="images/profile.png" alt="Adhithi Profile">
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section reveal">
+
+        <h2>About <span>Me</span></h2>
+
+        <p>
+            I am a postgraduate Computer Science student and aspiring
+            Full Stack Developer. I have practical experience working
+            with Python, Django, PHP, MySQL, HTML, CSS and JavaScript.
+            I enjoy developing web applications and improving my
+            technical and creative skills.
+        </p>
+
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section reveal">
+
+        <h2>My <span>Education</span></h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+                <h3>M.Sc. Computer Science</h3>
+                <p>Alagappa University, Karaikudi</p>
+                <span>Postgraduate Degree</span>
+            </div>
+
+            <div class="education-card">
+                <h3>B.Sc. Computer Science</h3>
+                <p>Dr. Umayal Ramanathan College for Women</p>
+                <span>Undergraduate Degree</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Internship -->
+    <section id="internship" class="section reveal">
+
+        <h2>My <span>Internship</span></h2>
+
+        <div class="internship-container">
+
+            <div class="internship-card">
+
+                <h3>Hitasoft Technology Solutions</h3>
+
+                <p class="company-location">Madurai</p>
+
+                <p>
+                    Developed a Fingerprint-Based ATM System
+                    using Python Full Stack technologies.
+                </p>
+
+                <span class="tech">Python | Django</span>
+
+            </div>
+
+            <div class="internship-card">
+
+                <h3>Visval Career Solutions Private Limited</h3>
+
+                <p>
+                    Developed Krishna Metals Shop Management System
+                    using PHP and MySQL.
+                </p>
+
+                <span class="tech">PHP | MySQL</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section reveal">
+
+        <h2>My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill">Python</div>
+            <div class="skill">Django</div>
+            <div class="skill">PHP</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">UI/UX Design</div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section reveal">
+
+        <h2>My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <!-- Fingerprint ATM Project -->
+            <div class="project-card">
+
+                <img src="images/atm.png"
+                     alt="Fingerprint ATM Project">
+
+                <h3>Fingerprint-Based ATM System</h3>
+
+                <p>
+                    A Python Full Stack application developed using Django
+                    for fingerprint-based ATM operations.
+                </p>
+
+                <span class="tech">Python | Django | MySQL</span>
+
+                <div class="project-buttons">
+
+                    <a href="https://github.com/adhithisudhakar"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                       GitHub ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Krishna Metals Project -->
+            <div class="project-card">
+
+                <img src="images/krishna metals.png"
+                     alt="Krishna Metals Project">
+
+                <h3>Krishna Metals Shop Management System</h3>
+
+                <p>
+                    A shop management web application for managing
+                    products, stock and sales using PHP and MySQL.
+                </p>
+
+                <span class="tech">PHP | MySQL</span>
+
+                <div class="project-buttons">
+
+                    <a href="https://github.com/adhithisudhakar"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                       GitHub ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Online Event Project -->
+            <div class="project-card">
+
+                <img src="images/online event.png"
+                     alt="Online Event Registration Project">
+
+                <h3>Online Event Registration System</h3>
+
+                <p>
+                    A college project website that displays events
+                    and allows students to register online.
+                </p>
+
+                <span class="tech">PHP | MySQL | HTML | CSS</span>
+
+                <div class="project-buttons">
+
+                    <a href="https://onlineeventadhithi.gamer.free/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                       Visit Project ↗
+                    </a>
+
+                    <a href="https://github.com/adhithisudhakar"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                       GitHub ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GitHub -->
+    <section id="github" class="section reveal">
+
+        <h2>My <span>GitHub</span></h2>
+
+        <p>
+            Explore my coding projects, repositories and development journey.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="https://github.com/adhithisudhakar"
+               target="_blank"
+               rel="noopener noreferrer">
+               Visit My GitHub
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section reveal">
+
+        <h2>Contact <span>Me</span></h2>
+
+        <p>Let's connect and build something amazing!</p>
+
+        <div class="contact-links">
+
+            <a href="mailto:adhithiadhithi897@gmail.com">
+                Email Me
+            </a>
+
+            <a href="https://linkedin.com/in/adhithi-sudhakar"
+               target="_blank"
+               rel="noopener noreferrer">
+               LinkedIn
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 S. Adhithi | Personal Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+<!-- Back to Top Button -->
+<button id="back-to-top" title="Back to Top">↑</button>
+</body>
+</html>
